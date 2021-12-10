@@ -1,3 +1,5 @@
+![](https://github.com/FPGAwars/iceIO/raw/main/wiki/Logo/iceIO-collection-github.png)
+
 Welcome to the iceIO wiki!
 
 
