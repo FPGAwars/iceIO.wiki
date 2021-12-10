@@ -1,4 +1,4 @@
-### [Home page](https://github.com/FPGAwars/iceIO/wiki)  
+### [iceIO Home page](https://github.com/FPGAwars/iceIO/wiki)  
 
 ### [ICESTUDIO](https://github.com/FPGAwars/icestudio/wiki)  
 
