@@ -5,7 +5,6 @@ Welcome to the iceIO wiki!
 
 ## TODO
 
-* Pull-ups blocks: Bus version (8 bits)
 * InOut blocks: Bus version (3,4,8 bits)
 
 -------
