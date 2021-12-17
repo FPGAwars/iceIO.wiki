@@ -25,6 +25,8 @@ These are **examples** of some blocks of this collection:
 
 ![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/intro-01.png)
 
+Notice that these blocks have a **different color** than usual. This is for hightlighting the fact that they are **special blocks** that depends on the **type of FPGA**, and **should always** be connected to an **FPGA pin**
+
 # TODO
 
 Work in progress
