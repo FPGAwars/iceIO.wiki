@@ -1,11 +1,33 @@
 ![](https://github.com/FPGAwars/iceIO/raw/main/wiki/Logo/iceIO-collection-github.png)
 
-Welcome to the iceIO wiki!
+# Contents
 
+* [Youtube Videos](#youtube-videos)  
+* [Introduction](#introduction)  
 
-## TODO
+# Youtube Videos
 
-* InOut blocks: Bus version (3,4,8 bits)
+All the documentation is in English, except these videos which are in Spanish
+
+**Click** on the images to see the **videos in Youtube** (TODO)
+
+## Video 1: xxx
+
+TODO
+
+[![Click to see the youtube video (TODO)](http://img.youtube.com/vi//0.jpg)]()   
+
+# Introduction
+
+In this collection you will find **blocks** for working with the **FPGA pins**. Use it in your digital circuits for opensource FPGAs created with [icestudio](https://icestudio.io/). The blocks in this collection depend on a particular FPGA family. Each FPGA has its own Input/Output block. If you use the wrong block (a block that is for other FPGA) you will get an error message
+
+These are examples of some blocks of this collection:
+
+![]()
+
+# TODO
+
+Work in progress
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
