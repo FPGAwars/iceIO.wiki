@@ -19,7 +19,7 @@ TODO
 
 # Introduction
 
-In this collection you will find **blocks** for working with the **FPGA pins**. Use it in your digital circuits for opensource FPGAs created with [icestudio](https://icestudio.io/). The blocks in this collection depend on a particular FPGA family. Each FPGA has its own Input/Output block. If you use the wrong block (a block that is for other FPGA) you will get an **error message**
+In this collection you will find **blocks** for working with the **FPGA pins**. Use it in your digital circuits for opensource FPGAs created with [icestudio](https://icestudio.io/). The blocks in this collection depend on a particular **FPGA family**. Each FPGA has its own Input/Output block. If you use the wrong block (a block that is for other FPGA) you will get an **error message**
 
 These are **examples** of some blocks of this collection:
 
@@ -28,6 +28,10 @@ These are **examples** of some blocks of this collection:
 # TODO
 
 Work in progress
+
+* Message errors:
+  * Conect something different than a pin
+  * Using the block with the wrong FPGA
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
