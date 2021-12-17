@@ -23,7 +23,7 @@ In this collection you will find **blocks** for working with the **FPGA pins**. 
 
 These are **examples** of some blocks of this collection:
 
-![]()
+![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/intro-01.png)
 
 # TODO
 
