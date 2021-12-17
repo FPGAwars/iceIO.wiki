@@ -27,7 +27,9 @@ These are **examples** of some blocks of this collection:
 
 Notice that these blocks have a **different color** than usual. This is for hightlighting the fact that they are **special blocks** that depends on the **type of FPGA**, and **should always** be connected to an **FPGA pin**
 
-# IO
+# IO Blocks
+
+TODO
 
 # TODO
 
