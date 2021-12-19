@@ -5,6 +5,7 @@
 * [Youtube Videos](#youtube-videos)  
 * [Introduction](#introduction)  
 * [FPGA IO Blocks](#fpga-io-blocks)  
+* [Installation in Icestudio](#installation-in-icestudio)  
 
 # Youtube Videos
 
