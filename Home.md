@@ -25,6 +25,7 @@
   * [Pull-up](#pull-up)  
     * [ICE40](#ice40-1)  
       * [Example 8: Testing one pull-up](#example-8-testing-one-pull-up)  
+      * [Example 9: Testing two pull-ups](#example-9-testing-two-pull-ups)  
 
 # Youtube Videos
 
