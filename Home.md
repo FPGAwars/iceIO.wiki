@@ -28,9 +28,15 @@ These are **examples** of some blocks of this collection:
 
 Notice that these blocks have a **different color** than usual. This is for hightlighting the fact that they are **special blocks** that depends on the **type of FPGA**, and **should always** be connected to an **FPGA pin**
 
-# IO Blocks
+# FPGA IO Blocks
+
+The FPGAs have some **special blocks** called PIOs (Programable Input/Outputs). These blocks are located near each of the **FPGA pins** and they are in charge of **configuring** each pin either as **input** or **output**. In addition, special features can be configured as well, like enabling the **internal pull-ups**
 
 ![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/iob-01.png)
+
+Each **FPGA** has its own **specialized PIO blocks**. Usually these blocks are placed and configured **automatically** by the Synthesis tool. But sometimes it is needed to place them **manually** and connect their ports to our circuit. That is the case when using **bidirection** pins
+
+The iceIO collection contains the blocks for configuring the pins and using them, for the different FPGA families
 
 TODO
 
