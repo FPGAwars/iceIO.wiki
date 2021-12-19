@@ -207,8 +207,9 @@ They look similar to the 1-bit version, except for the width of the Pin, din and
 
 ### Example 7: Configuration of two input pins (ICE40 FPGA)
 
+TODO
 
-
+![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-bus-01.png)
 
 
 # TODO
