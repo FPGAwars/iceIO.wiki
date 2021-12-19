@@ -17,6 +17,7 @@
     * [ECP5](#ecp5)  
       * [Example 4: Using the InOut block (ECP5 FPGA)](#example-2-using-the-inout-block-ecp5-fpga)  
       * [Implementation](#implementation-1)  
+      * [Example 5: Using the Inout block as output ECP5 FPGA](#example-5-using-the-inout-block-as-output-ecp5-fpga)  
 
 # Youtube Videos
 
