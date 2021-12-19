@@ -209,7 +209,7 @@ They look similar to the 1-bit version, except for the width of the Pin, din and
 
 TODO
 
-![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-bus-01.png)
+![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-bus-02.png)
 
 
 # TODO
