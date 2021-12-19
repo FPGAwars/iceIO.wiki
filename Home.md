@@ -56,7 +56,18 @@ There are **two types** of blocks: one for **configuring the pins** as input or 
 
 ## InOut: Configuring a pin as input or output
 
-(Picture)
+The **InOut** block is used for configuring the FPGA pin as input or output
+
+![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-01.png)
+
+This block has **4 ports**:
+
+* **pin**: It should be conected directly to an FPGA pin. If it is connected to something different than a pin an error message is displayed
+* **oe**: Output enable. This port is used for configuring the pin as input or output:
+  **0**: The pin is configured as input
+  **1**: The pin is configured as output
+* **din**: Input data. When the pin is configured as input, the data comming from the outside can be read from this port
+* **dout**: Output data. When the pin is configured as output, the bits written in this port are sent outside the FPGA 
 
 TODO
 
