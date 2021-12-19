@@ -30,6 +30,8 @@ Notice that these blocks have a **different color** than usual. This is for high
 
 # IO Blocks
 
+![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/iob-01.png)
+
 TODO
 
 # TODO
