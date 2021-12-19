@@ -48,6 +48,12 @@ Find **information about collections** and **how to install** them on this link:
 * Download the **ZIP file** from the [latest release](https://github.com/FPGAwars/iceIO/releases)
 * ...or get the ZIP file with the **latest changes** from the main branch: [iceIO-main.zip](https://github.com/FPGAwars/iceIO/archive/refs/heads/main.zip)
 
+# Using the collection
+
+There are two types of blocks: one for **configuring the pins** as input or output, and other for enabling the **internal pull-ups**. All these blocks should always be conected directly to an FPGA pin (if not, you will get an error message). Also, these blocks only can be used for an FPGA family. They are not valid for all the FPGAs
+
+## InOut: Configuring a pin as input or output
+
 
 TODO
 
