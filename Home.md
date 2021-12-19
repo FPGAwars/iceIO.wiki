@@ -115,6 +115,14 @@ The InOut block for the **ECP5 FPGA Family** is used in a similar way than for t
 
 #### Example 2: Using the InOut Block (ECP5 FPGA)
 
+This example is available on the **File/Examples/01-Input-Config/ULX3S-12F/01-button-LED** menu. It is an example of the **manually configuration** of a pin as input, for the **Radiona ULX3S-12F ECP5 FPGA board**
+
+![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-04.png)
+
+The B1 button is displayed on the **D1** LED
+
+
+
 # TODO
 
 Work in progress
