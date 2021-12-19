@@ -12,6 +12,7 @@
     * [ICE40](#ice40)
       * [Example 1: Using the InOut block (ICE40 FPGA)](#example-1-using-the-inout-block-ice40-fpga)  
       * [Implementation](#implementation)  
+    * [ECP5](#ecp5)  
 
 # Youtube Videos
 
