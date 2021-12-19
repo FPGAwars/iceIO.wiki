@@ -198,6 +198,10 @@ An external wire should be used to connect the **GN0** pin to the **GN1** or **G
 
 ## InOut: Multiple pins
 
+
+
+![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-bus-01.png)
+
 # TODO
 
 Work in progress
