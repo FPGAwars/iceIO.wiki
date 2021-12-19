@@ -214,7 +214,9 @@ In this example, two input pins are configured manually as inputs. The state of 
 
 ### Implementation
 
+The Implementation of the InOut blocks for **N bits** is the same for all the FPGA families. In this picture the implementation of the 2-bits InOut blocks is shown
 
+![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-bus-03.png)
 
 # TODO
 
