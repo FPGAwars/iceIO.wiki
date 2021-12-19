@@ -45,7 +45,7 @@ The **iceIO collection** contains the blocks for **configuring** the **pins** an
 Find **information about collections** and **how to install** them on this link: [Installing the iceK collection in Icestudio](https://github.com/FPGAwars/iceK/wiki#installation-in-icestudio). It was written for the iceK collection as an example. Use the repo of the icewires collection instead
 
 ### Quick Download:
-* Download the **ZIP file** from the [latest release](https://github.com/FPGAwars/iceWires/releases)
+* Download the **ZIP file** from the [latest release](https://github.com/FPGAwars/iceIO/releases)
 * ...or get the ZIP file with the **latest changes** from the main branch: [iceIO-main.zip](https://github.com/FPGAwars/iceIO/archive/refs/heads/main.zip)
 
 
