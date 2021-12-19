@@ -207,9 +207,12 @@ They look similar to the 1-bit version, except for the width of the Pin, din and
 
 ### Example 7: Configuration of two input pins (ICE40 FPGA)
 
-TODO
+In this example, two input pins are configured manually as inputs. The state of the two buttons, SW1 and SW2 is shown on LEDs 0 and 1
 
 ![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-bus-02.png)
+
+### Implementation
+
 
 
 # TODO
