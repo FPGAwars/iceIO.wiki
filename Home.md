@@ -56,6 +56,7 @@ There are **two types** of blocks: one for **configuring the pins** as input or 
 
 ## InOut: Configuring a pin as input or output
 
+(Picture)
 
 TODO
 
