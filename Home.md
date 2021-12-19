@@ -51,7 +51,7 @@ Find **information about collections** and **how to install** them on this link:
 
 # Using the collection
 
-There are two types of blocks: one for **configuring the pins** as input or output, and other for enabling the **internal pull-ups**. All these blocks should always be conected directly to an FPGA pin (if not, you will get an error message). Also, these blocks only can be used for an FPGA family. They are not valid for all the FPGAs
+There are **two types** of blocks: one for **configuring the pins** as input or output, and other for enabling the **internal pull-ups**. All these blocks should always be conected directly to an FPGA pin (if not, you will get an error message). Also, these blocks only can be used for an FPGA family. They are not valid for all the FPGAs
 
 ## InOut: Configuring a pin as input or output
 
