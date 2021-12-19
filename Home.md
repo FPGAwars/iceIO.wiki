@@ -15,7 +15,7 @@
       * [Example 2: Using the InOut block as Output (ICE40 FPGA)](#example-2-using-the-inout-block-as-output-ice40-fpga)  
       * [Example 3: Using the InOut as Input/Output](#example-3-using-the-inout-block-as-inputoutput-ecp5-fpga)  
     * [ECP5](#ecp5)  
-      * [Example 2: Using the InOut block (ECP5 FPGA)](#example-2-using-the-inout-block-ecp5-fpga)  
+      * [Example 4: Using the InOut block (ECP5 FPGA)](#example-2-using-the-inout-block-ecp5-fpga)  
       * [Implementation](#implementation-1)  
 
 # Youtube Videos
@@ -143,7 +143,7 @@ An external wire should be used to connect the **DO** pin to the **D1** or **D2*
 
 The InOut block for the **ECP5 FPGA Family** is used in a similar way than for the ICE40 family
 
-#### Example 2: Using the InOut Block as output (ECP5 FPGA)
+#### Example 4: Using the InOut Block as input (ECP5 FPGA)
 
 This example is available on the **File/Examples/01-Input-Config/ULX3S-12F/01-button-LED** menu. It is an example of the **manually configuration** of a pin as input, for the **Radiona ULX3S-12F ECP5 FPGA board**
 
@@ -170,6 +170,8 @@ TRELLIS_IO #(
 You can **double click** on the block for displaying its implementation:
 
 ![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-05.png)
+
+#### Example 5: Using the InOut Block as output (ECP5 FPGA)
 
 # TODO
 
