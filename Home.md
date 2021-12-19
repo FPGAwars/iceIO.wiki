@@ -129,7 +129,7 @@ This is just an example on how to configure manually the pin as **output** using
 
 The InOut block for the **ECP5 FPGA Family** is used in a similar way than for the ICE40 family
 
-#### Example 2: Using the InOut Block (ECP5 FPGA)
+#### Example 2: Using the InOut Block as output (ECP5 FPGA)
 
 This example is available on the **File/Examples/01-Input-Config/ULX3S-12F/01-button-LED** menu. It is an example of the **manually configuration** of a pin as input, for the **Radiona ULX3S-12F ECP5 FPGA board**
 
@@ -156,6 +156,8 @@ TRELLIS_IO #(
 You can **double click** on the block for displaying its implementation:
 
 ![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-05.png)
+
+#### Example 3: Using the InOut Block as input/output (ECP5 FPGA)
 
 # TODO
 
