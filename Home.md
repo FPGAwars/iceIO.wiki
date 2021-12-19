@@ -9,6 +9,7 @@
   * [Quick Download](#quick-download)  
 * [Using the collection](#using-the-collection)  
   * [InOut: Configuring a pin as input or oputput](#inout-configuring-a-pin-as-input-or-output)  
+    * [Example 1: Using the InOut block](#example-1-using-the-inout-block)  
 
 # Youtube Videos
 
