@@ -83,6 +83,10 @@ This example is available on the **File/Examples/01-Input-Config/Alhmabra-II/01-
 
 The SW1 button is displayed on the **LED0**
 
+This is just an example on how to configure manually the pin as input using the InOut block. Usually this is done automatically by the Synthesizer
+
+#### Implementation
+
 
 
 
