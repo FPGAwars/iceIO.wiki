@@ -46,7 +46,7 @@ Find **information about collections** and **how to install** them on this link:
 
 ### Quick Download:
 * Download the **ZIP file** from the [latest release](https://github.com/FPGAwars/iceWires/releases)
-* ...or get the ZIP file with the **latest changes** from the main branch: [iceWires-main.zip](https://github.com/FPGAwars/iceWires/archive/refs/heads/main.zip)
+* ...or get the ZIP file with the **latest changes** from the main branch: [iceIO-main.zip](https://github.com/FPGAwars/iceIO/archive/refs/heads/main.zip)
 
 
 TODO
