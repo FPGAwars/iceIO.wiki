@@ -129,10 +129,15 @@ This is just an example on how to configure manually the pin as **output** using
 
 #### Example 3: Using the InOut Block as input/output (ECP5 FPGA)
 
-TODO
+This example is available on the **File/Examples/03-InOut-test/Alhmabra-II/01-Inout-button-LED** menu. It is an example of the **manually configuration** of a pin as input/output, for the **Alhambra-II ICE40 FPGA board**
 
 ![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-08.png)
 
+The button SW2 is used for seting the configuration of the pin:
+* **0**: Button not pressed. Input pin
+* **1**: Button pressed. Output pin
+
+An external wire should be used to connect the **DO** pin to the **D1** or **D2** pins. The former is for reading a button (input) and the later for writing on a LED (output)
 
 ### ECP5
 
