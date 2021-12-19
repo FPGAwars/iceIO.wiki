@@ -4,7 +4,7 @@
 
 * [Youtube Videos](#youtube-videos)  
 * [Introduction](#introduction)  
-* [IO Blocks](#io-blocks)  
+* [FPGA IO Blocks](#fpga-io-blocks)  
 
 # Youtube Videos
 
