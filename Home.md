@@ -195,6 +195,8 @@ The button B2 is used for seting the configuration of the pin:
 
 An external wire should be used to connect the **GN0** pin to the **GN1** or **GN2** pins. The former is for reading a button (input) and the later for writing on a LED (output)
 
+## InOut: Multiple pins
+
 # TODO
 
 Work in progress
