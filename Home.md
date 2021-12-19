@@ -201,7 +201,7 @@ An external wire should be used to connect the **GN0** pin to the **GN1** or **G
 
 For working with **multiple pins** we use the **InOut-xN** and ****InOut-right-xN blocks, where N is the number of bits. They contanin N InOut blocks in paralell
 
-They look similar to the 1-bit version, except for the width of the Pin, din and dout ports
+They look similar to the 1-bit version, except for the width of the Pin, din and dout ports In this picture you can see the 2-bits InOut blocks:
 
 ![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-bus-01.png)
 
