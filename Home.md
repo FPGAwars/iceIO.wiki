@@ -110,6 +110,8 @@ You can **double click** on the block for displaying its implementation:
 ![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-03.png)
 
 
+#### Example 2: Using the InOut Block as output (ICE40 FPGA)
+
 ### ECP5
 
 The InOut block for the **ECP5 FPGA Family** is used in a similar way than for the ICE40 family
