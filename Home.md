@@ -223,7 +223,15 @@ It consist of two InOut blocks placed in paralell
 
 ## Pull-up
 
-In some FPGAs the PIO blocks can also be used for **enabling** the **internal pull-ups** when configured as inputs. In that cases we use the **Pull-up** block
+In some FPGAs the PIO blocks can also be used for **enabling** the **internal pull-ups** when configured as inputs. In that cases we use the **Pull-up** blocks
+
+(Picture of pull-up and pull-up-xN bits)
+
+### ICE40
+
+* Example 1
+* Example 2
+* Implementation 
 
 # TODO
 
