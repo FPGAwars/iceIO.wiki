@@ -111,7 +111,7 @@ You can **double click** on the block for displaying its implementation:
 
 ### ECP5
 
-The InOut block for the ECP5 FPGA Family is used in a similar way than for the ICE40 family
+The InOut block for the **ECP5 FPGA Family** is used in a similar way than for the ICE40 family
 
 #### Example 2: Using the InOut Block (ECP5 FPGA)
 
