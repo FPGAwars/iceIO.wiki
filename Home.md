@@ -238,6 +238,8 @@ The **pin ports** should always be **connected directly** to **FPGA pins**. If n
 
 The PIO blocks of the **ICE40 FPGA** family have **internal pull-ups** that can be configured 
 
+#### Example 8: Testing one pull-up
+
 * Example 1
 * Example 2
 * Implementation 
