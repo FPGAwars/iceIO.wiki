@@ -79,11 +79,8 @@ This block has **4 ports**:
 
 There is another block, **InOut-right**, that is exactly the same but the **pin** port is located on the right instead that on the left
 
-#### Example 3: Using the InOut Block as input/output (ECP5 FPGA)
-
-![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-08.png)
-
 ![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-06.png)
+
 
 ### ICE40
 
@@ -130,8 +127,12 @@ The **LED0** is blinking at the rate of 0.5Hz
 
 This is just an example on how to configure manually the pin as **output** using the InOut-right block. Usually this is done automatically by the Synthesizer
 
+#### Example 3: Using the InOut Block as input/output (ECP5 FPGA)
 
-https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-08.png
+TODO
+
+![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-08.png)
+
 
 ### ECP5
 
