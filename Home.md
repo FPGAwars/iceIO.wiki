@@ -87,10 +87,24 @@ This is just an example on how to configure manually the pin as input using the 
 
 #### Implementation
 
+As the InOut blocks are foundamental, they all are implemented in **Verilog**
 
+```verilog
+SB_IO #(
+      .PIN_TYPE(6'b1010_01),
+      .PULLUP(1'b0)
+) triState (
+      .PACKAGE_PIN(pin),
+      .OUTPUT_ENABLE(oe),
+      .D_OUT_0(dout),
+      .D_IN_0(din)
+);
+```
 
+You can **double click** on the block for displaying its implementation:
 
-TODO
+![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-03.png)
+
 
 # TODO
 
