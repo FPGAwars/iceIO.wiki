@@ -220,6 +220,10 @@ The Implementation of the InOut blocks for **N bits** is the same for all the FP
 
 It consist of two InOut blocks placed in paralell
 
+## Pull-up
+
+In some FPGAs the PIO blocks can also be used for **enabling** the **internal pull-ups** when configured as inputs
+
 # TODO
 
 Work in progress
