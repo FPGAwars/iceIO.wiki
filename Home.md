@@ -23,6 +23,7 @@
     * [Example 7: Configuration of two input pins (ICE40 FPGA)](#example-7-configuration-of-two-input-pins-ice40-fpga)  
     * [Implementation](#implementation-2)  
   * [Pull-up](#pull-up)  
+    * [ICE40](#ice40-1)  
 
 # Youtube Videos
 
