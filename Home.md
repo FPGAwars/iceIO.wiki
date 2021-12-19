@@ -222,7 +222,7 @@ It consist of two InOut blocks placed in paralell
 
 ## Pull-up
 
-In some FPGAs the PIO blocks can also be used for **enabling** the **internal pull-ups** when configured as inputs
+In some FPGAs the PIO blocks can also be used for **enabling** the **internal pull-ups** when configured as inputs. In that cases we use the **Pull-up** block
 
 # TODO
 
