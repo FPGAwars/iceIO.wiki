@@ -245,6 +245,10 @@ In this example the internal pull-up is actived. The state of the **D0 input** p
 
 ![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/pull-up-02.png)
 
+#### Example 9: Testing two pull-ups
+
+![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/pull-up-03.png)
+
 TODO
 
 
