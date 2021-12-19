@@ -116,6 +116,14 @@ You can **double click** on the block for displaying its implementation:
 
 #### Example 2: Using the InOut Block as output (ICE40 FPGA)
 
+This example is available on the **File/Examples/02-Output-Config/Alhmabra-II/01-blinking-LED** menu. It is an example of the **manually configuration** of a pin as output, for the **Alhambra-II ICE40 FPGA board**
+
+![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-07.png)
+
+The **LED0** is blinking at the rate of 0.5Hz
+
+This is just an example on how to configure manually the pin as **output** using the InOut-right block. Usually this is done automatically by the Synthesizer
+
 ### ECP5
 
 The InOut block for the **ECP5 FPGA Family** is used in a similar way than for the ICE40 family
