@@ -241,6 +241,10 @@ The PIO blocks of the **ICE40 FPGA** family have **internal pull-ups** that can 
 
 #### Example 8: Testing one pull-up
 
+In this example the internal pull-up is actived. The state of the **D0 input** pin is shown on **LED0**
+
+![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/pull-up-02.png)
+
 TODO
 
 
