@@ -56,7 +56,7 @@ There are **two types** of blocks: one for **configuring the pins** as input or 
 
 ## InOut: Configuring a pin as input or output
 
-The **InOut** block is used for configuring the FPGA pin as input or output
+The **InOut** block is used for configuring the FPGA pin as input or output. It can be found in the **InOut Menu** and the **FPGA family** submenu (ex. InOut/ICE40/InOut)
 
 ![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-01.png)
 
@@ -68,6 +68,15 @@ This block has **4 ports**:
   **1**: The pin is configured as output
 * **din**: Input data. When the pin is configured as input, the data comming from the outside can be read from this port
 * **dout**: Output data. When the pin is configured as output, the bits written in this port are sent outside the FPGA 
+
+### Example 1: Using the InOut Block
+
+This example is available on the **File/Examples/03-Split/Alhmabra-II** folder. The **two buttons** of the Alhambra-II board are shown on the **LEDs 7** and **0** respectivelly. This functionality can be implemented in different ways. In this examples a **2-bits Bus Split-all** block is used
+
+![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/Split-05.png)
+
+The two buttons are read in a 2-bits Bus that is split into its two independent bits. The Most significant bit is shown on LED7 and the Less Significan Bit on the LED0 
+
 
 TODO
 
