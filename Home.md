@@ -75,6 +75,8 @@ This block has **4 ports**:
 * **din**: Input data. When the pin is configured as input, the data comming from the outside can be read from this port
 * **dout**: Output data. When the pin is configured as output, the bits written in this port are sent outside the FPGA 
 
+(TODO: InOut-right: Picture)  
+
 ### ICE40
 
 Every FPGA family has its own InOut blocks. They all look the same (the same 4 ports)
