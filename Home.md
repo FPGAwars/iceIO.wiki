@@ -225,7 +225,12 @@ It consist of two InOut blocks placed in paralell
 
 In some FPGAs the PIO blocks can also be used for **enabling** the **internal pull-ups** when configured as inputs. In that cases we use the **Pull-up** blocks
 
-(Picture of pull-up and pull-up-xN bits)
+In this picture the **pull-up** and **Pull-up-x2** blocks are shown
+
+![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/pull-up-01.png)
+
+The top **parameter** is used for configuring the pull-up. If it is set to **0**, the pull-up is **not active**. If it is **1**, the **internal pull-up** is **enabled**
+
 
 ### ICE40
 
