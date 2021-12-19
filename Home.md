@@ -218,6 +218,8 @@ The Implementation of the InOut blocks for **N bits** is the same for all the FP
 
 ![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-bus-03.png)
 
+It consist of two InOut blocks placed in paralell
+
 # TODO
 
 Work in progress
