@@ -248,6 +248,8 @@ In this example the internal pull-up is actived. The state of the **D0 input** p
 
 #### Example 9: Testing two pull-ups
 
+The **two internal pull-ups** of the D0 and D1 pines are enabled. The state of these pins are shown on the LEDs 0 and 1
+
 ![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/pull-up-03.png)
 
 TODO
