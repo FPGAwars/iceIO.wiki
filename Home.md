@@ -241,8 +241,10 @@ The PIO blocks of the **ICE40 FPGA** family have **internal pull-ups** that can 
 
 #### Example 8: Testing one pull-up
 
-* Example 1
-* Example 2
+TODO
+
+
+* Example 9: Testing two pull-ups
 * Implementation 
 
 # TODO
