@@ -73,6 +73,8 @@ This block has **4 ports**:
 
 ### ICE40
 
+Every FPGA family has its own InOut blocks. They all look the same (the same 4 ports)
+
 #### Example 1: Using the InOut Block (ICE40 FPGA)
 
 This example is available on the **File/Examples/01-Input-Config/Alhmabra-II/01-button-LED** menu. It is an example of the **manually configuration** of a pin as input, for the **Alhambra-II ICE40 FPGA board**
