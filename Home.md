@@ -8,6 +8,7 @@
 * [Installation in Icestudio](#installation-in-icestudio)  
   * [Quick Download](#quick-download)  
 * [Using the collection](#using-the-collection)  
+  * [InOut: Configuring a pin as input or oputput](#inout-configuring-a-pin-as-input-or-output)  
 
 # Youtube Videos
 
