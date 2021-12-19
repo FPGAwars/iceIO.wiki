@@ -142,6 +142,10 @@ You can **double click** on the block for displaying its implementation:
 
 ![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-05.png)
 
+## InOut-right: Configuring a pin as input or output
+
+The **InOut-right** blocks are exactly the same as the **InOut** blocks, but the pin port is located on the **right** instead of on the left.   
+
 # TODO
 
 Work in progress
