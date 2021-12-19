@@ -13,7 +13,7 @@
       * [Example 1: Using the InOut block as Input (ICE40 FPGA)](#example-1-using-the-inout-block-as-input-ice40-fpga)  
       * [Implementation](#implementation)  
       * [Example 2: Using the InOut block as Output (ICE40 FPGA)](#example-2-using-the-inout-block-as-output-ice40-fpga)  
-      * [Example 3: Using the InOut as Input/Output](#example-3-using-the-inout-block-as-inputoutput-ecp5-fpga)  
+      * [Example 3: Using the InOut as Input/Output](#example-3-using-the-inout-block-as-inputoutput-ice40-fpga)  
     * [ECP5](#ecp5)  
       * [Example 4: Using the InOut block (ECP5 FPGA)](#example-2-using-the-inout-block-ecp5-fpga)  
       * [Implementation](#implementation-1)  
@@ -128,7 +128,7 @@ The **LED0** is blinking at the rate of 0.5Hz
 
 This is just an example on how to configure manually the pin as **output** using the InOut-right block. Usually this is done automatically by the Synthesizer
 
-#### Example 3: Using the InOut Block as input/output (ECP5 FPGA)
+#### Example 3: Using the InOut Block as input/output (ICE40 FPGA)
 
 This example is available on the **File/Examples/03-InOut-test/Alhmabra-II/01-Inout-button-LED** menu. It is an example of the **manually configuration** of a pin as input/output, for the **Alhambra-II ICE40 FPGA board**
 
@@ -173,6 +173,26 @@ You can **double click** on the block for displaying its implementation:
 ![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-05.png)
 
 #### Example 5: Using the InOut Block as output (ECP5 FPGA)
+
+This example is available on the **File/Examples/02-Output-Config/ULX3S-12F/01-blinking-LED** menu. It is an example of the **manually configuration** of a pin as output, for the **Radiona ULX3S ECP5 FPGA board**
+
+![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-09.png)
+
+The **LED 0** is blinking
+
+This is just an example on how to configure manually the pin as **output** using the InOut-right block. Usually this is done automatically by the Synthesizer
+
+#### Example 6: Using the InOut Block as input/output (ECP5 FPGA)
+
+This example is available on the **File/Examples/03-InOut-test/ULX3S-12F/01-Inout-button-LED** menu. It is an example of the **manually configuration** of a pin as input/output, for the **Radiona ULX3S ECP5 FPGA board**
+
+![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-10.png)
+
+The button B2 is used for seting the configuration of the pin:
+* **0**: Button not pressed. Input pin
+* **1**: Button pressed. Output pin
+
+An external wire should be used to connect the **GN0** pin to the **GN1** or **GN2** pins. The former is for reading a button (input) and the later for writing on a LED (output)
 
 # TODO
 
