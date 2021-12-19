@@ -252,11 +252,43 @@ The **two internal pull-ups** of the D0 and D1 pines are enabled. The state of t
 
 ![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/pull-up-03.png)
 
-TODO
+#### Implementation
 
+The **pull-up** for the **ICE40 FPGA** family is implemented in Verilog:
 
-* Example 9: Testing two pull-ups
-* Implementation 
+```verilog
+// 1-Pull up
+
+//-- Place the IO block, configured as  
+//-- input with pull-up
+SB_IO
+  #(
+    .PIN_TYPE(6'b 1010_01),
+    
+    //-- The pull-up is activated or not
+    //-- depeding on the ON parameter
+    .PULLUP(ON)
+    
+  ) input_pin (
+
+    //--- Input pin
+    .PACKAGE_PIN(i),
+    
+    //-- Block output
+    .D_IN_0(o),
+    
+    //-- Configured as input
+    .OUTPUT_ENABLE(1'b0),
+    
+    //-- Not used
+    .D_OUT_0(1'b0)
+  );
+```
+
+You can **double click** on the block for displaying its implementation:
+
+![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/pull-up-04.png)
+
 
 # TODO
 
