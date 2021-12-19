@@ -231,8 +231,11 @@ In this picture the **pull-up** and **Pull-up-x2** blocks are shown
 
 The top **parameter** is used for configuring the pull-up. If it is set to **0**, the pull-up is **not active**. If it is **1**, the **internal pull-up** is **enabled**
 
+The **pin ports** should always be **connected directly** to **FPGA pins**. If not, an **error message** will be displayed
 
 ### ICE40
+
+The PIO blocks of the **ICE40 FPGA** family have **internal pull-ups** that can be configured 
 
 * Example 1
 * Example 2
