@@ -7,6 +7,7 @@
 * [FPGA IO Blocks](#fpga-io-blocks)  
 * [Installation in Icestudio](#installation-in-icestudio)  
   * [Quick Download](#quick-download)  
+* [Using the collection](#using-the-collection)  
 
 # Youtube Videos
 
