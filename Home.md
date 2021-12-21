@@ -30,6 +30,7 @@
 * [Error messages](#error-messages)  
 * [Translations](#translations)  
 * [Organization of the collection](#organization-of-the-collection)  
+* [Contributing to the collection](#contributing-to-the-collection)  
 
 
 # Youtube Videos
