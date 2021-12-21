@@ -313,6 +313,21 @@ This error is displayed when you are using a board with an ICE40 FPGA but you ha
 
 ![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/error-02.png)
 
+```
+There are errors in the design...
+ERROR: Module `\TRELLIS_IO' referenced in module
+`\va91acb_v43ad2d' in cell  '\siod_out_bidir' is not part of the design
+```
+This other error is displayed when you are using a board with an ECP5 FPGA but you have placed wrongly an InOut block for other Family (For example ICE40):
+
+![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/error-03.png)
+
+```
+There are errors in the design...
+ERROR: Module `\SB_IO' referenced in module
+`\v328169_v43ad2d' in cell `\tristate' is not part of the design
+```
+
 # TODO
 
 Work in progress
