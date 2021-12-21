@@ -309,6 +309,10 @@ There are errors in the design...
 ERROR: No wire found for port PACKAGE_PIN on destination cell
 ```
 
+This error is displayed when you are using a board with an ICE40 FPGA but you have placed wrongly an InOut block for other Family (For example ECP5):
+
+![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/error-02.png)
+
 # TODO
 
 Work in progress
