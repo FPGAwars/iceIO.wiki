@@ -334,7 +334,7 @@ ERROR: Module `\SB_IO' referenced in module
 
 The collection can be translated to any language. Any translation is very welcome!! 😀️ If you want to **translate** it to your **native languaje** please **follow these instructions**: [Translating the collection into your language](https://github.com/FPGAwars/iceK/wiki/Translating-the-collection-into-your-language). This instructions are for the **iceK** collection, but the translation procedure is the same for any other collection
 
-![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/translations-01.png)
+![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/translation-01.png)
 
 # Organization of the collection
 
@@ -350,7 +350,7 @@ The **Organization of this collections** is exactly the same than all the other 
 * `wiki`: Images used in this wiki
 
 
-These is the **Index** file:
+This is the **Index** file:
 
 * **00-Index.ice**:
 
