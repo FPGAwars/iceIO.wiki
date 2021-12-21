@@ -354,7 +354,7 @@ This is the **Index** file:
 
 * **00-Index.ice**:
 
-![](https://github.com/FPGAwars/iceWires/raw/main/wiki/images/organization-01.png)
+![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/index.png)
 
 
 # Contributing to the collection
