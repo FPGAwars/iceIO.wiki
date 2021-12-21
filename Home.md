@@ -298,6 +298,17 @@ The **arrays of N pull-ups** are implemented placing N of this modules in parale
 
 # Error messages
 
+There are two different errors we can get when working with the Input/Output blocks. The first one is displayed when there is **NO FPGA pin connected directly to the pin port**. In this example the input pin is not connected directly to the InOut block, but though a NOT gate. This is incorrect
+
+![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/error-01.png)
+
+This is the **error messages**:
+
+```
+There are errors in the design...
+ERROR: No wire found for port PACKAGE_PIN on destination cell
+```
+
 # TODO
 
 Work in progress
