@@ -92,7 +92,7 @@ This block has **4 ports**:
 * **din**: Input data. When the pin is configured as input, the data comming from the outside can be read from this port
 * **dout**: Output data. When the pin is configured as output, the bits written in this port are sent outside the FPGA 
 
-There is another block, **InOut-right**, that is exactly the same but the **pin** port is located on the right instead that on the left
+There is another block, **InOut-right**, that is exactly the same but the **pin** port is located on the right instead of on the left
 
 ![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-06.png)
 
