@@ -294,6 +294,8 @@ The **arrays of N pull-ups** are implemented placing N of this modules in parale
 
 ![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/pull-up-05.png)
 
+# Error messages
+
 # TODO
 
 Work in progress
