@@ -290,6 +290,9 @@ You can **double click** on the block for displaying its implementation:
 
 ![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/pull-up-04.png)
 
+The **arrays of N pull-ups** are implemented placing N of this modules in paralell. In this figure it is shown the implementation of the **pull-up-x02 block**
+
+![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/pull-up-05.png)
 
 # TODO
 
