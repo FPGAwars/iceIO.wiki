@@ -2,7 +2,6 @@
 
 # Contents
 
-* [Youtube Videos](#youtube-videos)  
 * [Introduction](#introduction)  
 * [FPGA IO Blocks](#fpga-io-blocks)  
 * [Installation in Icestudio](#installation-in-icestudio)  
@@ -31,19 +30,6 @@
 * [Translations](#translations)  
 * [Organization of the collection](#organization-of-the-collection)  
 * [Contributing to the collection](#contributing-to-the-collection)  
-
-
-# Youtube Videos
-
-All the documentation is in English, except these videos which are in Spanish
-
-**Click** on the images to see the **videos in Youtube** (TODO)
-
-## Video 1: xxx
-
-TODO
-
-[![Click to see the youtube video (TODO)](http://img.youtube.com/vi//0.jpg)]()   
 
 # Introduction
 
