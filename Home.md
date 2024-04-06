@@ -17,6 +17,7 @@
     * [Example 6: Using the Inout block as input/ouput (ECP5 FPGA)](#example-6-using-the-inout-block-as-inputoutput-ecp5-fpga)  
   * [InOut: Multiple pins](#inout-multiple-pins)  
     * [Implementation I: Verilog](#implementation-1-verilog)  
+    * [Implementation II: Blocks](#implementation-2-blocks)  
     * [Example 7: Configuration of two input pins (ICE40 FPGA)](#example-7-configuration-of-two-input-pins-ice40-fpga)  
     * [Implementation](#implementation-2)  
   * [Pull-up](#pull-up)  
