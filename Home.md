@@ -13,7 +13,7 @@
     * [Example 2: Using the InOut block as Output (ICE40 FPGA)](#example-2-using-the-inout-block-as-output-ice40-fpga)  
     * [Example 3: Using the InOut as Input/Output](#example-3-using-the-inout-block-as-inputoutput-ice40-fpga)  
     * [Example 4: Using the InOut block (ECP5 FPGA)](#example-4-using-the-inout-block-as-input-ecp5-fpga)  
-      * [Example 5: Using the Inout block as output ECP5 FPGA](#example-5-using-the-inout-block-as-output-ecp5-fpga)  
+    * [Example 5: Using the Inout block as output ECP5 FPGA](#example-5-using-the-inout-block-as-output-ecp5-fpga)  
       * [Example 6: Using the Inout block as input/ouput (ECP5 FPGA)](#example-6-using-the-inout-block-as-inputoutput-ecp5-fpga)  
   * [InOut: Multiple pins](#inout-multiple-pins)  
     * [Example 7: Configuration of two input pins (ICE40 FPGA)](#example-7-configuration-of-two-input-pins-ice40-fpga)  
@@ -144,7 +144,7 @@ This example is available on the **File/Examples/01-Input-Config/ULX3S-12F/01-bu
 
 The B1 button is displayed on the **D1** LED
 
-#### Example 5: Using the InOut Block as output (ECP5 FPGA)
+### Example 5: Using the InOut Block as output (ECP5 FPGA)
 
 This example is available on the **File/Examples/02-Output-Config/ULX3S-12F/01-blinking-LED** menu. It is an example of the **manually configuration** of a pin as output, for the **Radiona ULX3S ECP5 FPGA board**
 
