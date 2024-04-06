@@ -146,26 +146,6 @@ This example is available on the **File/Examples/01-Input-Config/ULX3S-12F/01-bu
 
 The B1 button is displayed on the **D1** LED
 
-#### Implementation
-
-This is the implementation of the InOut block for the **ECP5 FPGA Family**, in **Verilog**
-
-```verilog
-TRELLIS_IO #(
-       .DIR("BIDIR")
-  ) siod_out_bidir (
-      .B(pin),
-      .T(~oe),
-      .I(dout),
-      .O(din)
-      
-  );
-```
-
-You can **double click** on the block for displaying its implementation:
-
-![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-05.png)
-
 #### Example 5: Using the InOut Block as output (ECP5 FPGA)
 
 This example is available on the **File/Examples/02-Output-Config/ULX3S-12F/01-blinking-LED** menu. It is an example of the **manually configuration** of a pin as output, for the **Radiona ULX3S ECP5 FPGA board**
