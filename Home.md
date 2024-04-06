@@ -33,7 +33,7 @@
 
 # Introduction
 
-In this collection you will find **blocks** for working with the **FPGA pins**. Use it in your digital circuits for opensource FPGAs created with [icestudio](https://icestudio.io/). The blocks in this collection depend on a particular **FPGA family**. Each FPGA has its own Input/Output block. If you use the wrong block (a block that is for other FPGA) you will get an **error message**
+In this collection you will find **blocks** for working with the **FPGA pins**. Use it in your digital circuits for opensource FPGAs created with [icestudio](https://icestudio.io/). Some of the blocks in this collection depend on a particular **FPGA family**, others are generic. If you use the wrong block (a block that is for other FPGA) you will get an **error message**
 
 These are **examples** of some blocks of this collection:
 
