@@ -122,7 +122,7 @@ This example is available on the **File/Examples/02-Output-Config/Alhmabra-II/01
 
 ![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-07.png)
 
-The **LED0** is blinking at the rate of 0.5Hz
+The **LED0** is blinking at the rate of 1Hz
 
 This is just an example on how to configure manually the pin as **output** using the InOut-right block. Usually this is done automatically by the Synthesizer
 
