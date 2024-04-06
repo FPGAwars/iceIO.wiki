@@ -94,18 +94,21 @@ This is just an example on how to configure manually the pin as input using the 
 
 #### Implementation
 
-As the InOut blocks are foundamental, they all are implemented in **Verilog**
+As the InOut blocks are foundamental, they all are implemented in **Verilog**. This verilog code is **generic**. The parameter `N` is used for chaging the number of data bits
 
 ```verilog
-SB_IO #(
-      .PIN_TYPE(6'b1010_01),
-      .PULLUP(1'b0)
-) triState (
-      .PACKAGE_PIN(pin),
-      .OUTPUT_ENABLE(oe),
-      .D_OUT_0(dout),
-      .D_IN_0(din)
-);
+//-- Generic InOut
+//-- Number of data bits
+localparam N = 1;
+
+//-- Configuration as input:
+//---- Read from pin --> din
+assign din = oe ? {N{1'b0}}  : pin;
+
+//-- Configuration as output
+//-- din is always 0!
+//-- dout --> pin
+assign pin = oe ? dout : {N{1'bZ}};
 ```
 
 You can **double click** on the block for displaying its implementation:
