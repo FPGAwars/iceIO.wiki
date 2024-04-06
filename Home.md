@@ -10,7 +10,7 @@
   * [InOut: Configuring a pin as input or oputput](#inout-configuring-a-pin-as-input-or-output)  
     * [Example 1: Using the InOut block as Input (ICE40 FPGA)](#example-1-using-the-inout-block-as-input-ice40-fpga)  
       * [Implementation](#implementation)  
-      * [Example 2: Using the InOut block as Output (ICE40 FPGA)](#example-2-using-the-inout-block-as-output-ice40-fpga)  
+    * [Example 2: Using the InOut block as Output (ICE40 FPGA)](#example-2-using-the-inout-block-as-output-ice40-fpga)  
       * [Example 3: Using the InOut as Input/Output](#example-3-using-the-inout-block-as-inputoutput-ice40-fpga)  
     * [ECP5](#ecp5)  
       * [Example 4: Using the InOut block (ECP5 FPGA)](#example-2-using-the-inout-block-ecp5-fpga)  
@@ -116,7 +116,7 @@ You can **double click** on the block for displaying its implementation:
 ![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-03.png)
 
 
-#### Example 2: Using the InOut Block as output (ICE40 FPGA)
+### Example 2: Using the InOut Block as output (ICE40 FPGA)
 
 This example is available on the **File/Examples/02-Output-Config/Alhmabra-II/01-blinking-LED** menu. It is an example of the **manually configuration** of a pin as output, for the **Alhambra-II ICE40 FPGA board**
 
