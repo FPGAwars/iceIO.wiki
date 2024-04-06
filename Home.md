@@ -174,19 +174,42 @@ They look similar to the 1-bit version, except for the width of the Pin, din and
 
 ![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-bus-01.png)
 
-### Example 7: Configuration of two input pins (ICE40 FPGA)
+There are two implementations: In Verilog or by means of other blocks
 
-In this example, two input pins are configured manually as inputs. The state of the two buttons, SW1 and SW2 is shown on LEDs 0 and 1
+### Implementation 1: Verilog
 
-![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-bus-02.png)
+It is the same implementation given above, but in the case of multple pins the parameter N should be change. For example, this is the verilog code corresponding to a 2-bits InOut block:
 
-### Implementation
+```verilog
+//-- Generic InOut
+//-- Number of data bits
+localparam N = 2;
+
+//-- Configuration as input:
+//---- Read from pin --> din
+assign din = oe ? {N{1'b0}}  : pin;
+
+//-- Configuration as output
+//-- din is always 0!
+//-- dout --> pin
+assign pin = oe ? dout : {N{1'bZ}};
+```
+
+### Implementation 2: Blocks
 
 The Implementation of the InOut blocks for **N bits** is the same for all the FPGA families. In this picture the implementation of the 2-bits InOut blocks is shown
 
 ![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-bus-03.png)
 
 It consist of two InOut blocks placed in paralell
+
+
+### Example 7: Configuration of two input pins (ICE40 FPGA)
+
+In this example, two input pins are configured manually as inputs. The state of the two buttons, SW1 and SW2 is shown on LEDs 0 and 1
+
+![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-bus-02.png)
+
 
 ## Pull-up
 
