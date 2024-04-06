@@ -8,8 +8,8 @@
   * [Quick Download](#quick-download)  
 * [Using the collection](#using-the-collection)  
   * [InOut: Configuring a pin as input or oputput](#inout-configuring-a-pin-as-input-or-output)  
+    * [Implementation](#implementation)  
     * [Example 1: Using the InOut block as Input (ICE40 FPGA)](#example-1-using-the-inout-block-as-input-ice40-fpga)  
-      * [Implementation](#implementation)  
     * [Example 2: Using the InOut block as Output (ICE40 FPGA)](#example-2-using-the-inout-block-as-output-ice40-fpga)  
     * [Example 3: Using the InOut as Input/Output](#example-3-using-the-inout-block-as-inputoutput-ice40-fpga)  
     * [Example 4: Using the InOut block (ECP5 FPGA)](#example-4-using-the-inout-block-as-input-ecp5-fpga)  
@@ -79,18 +79,7 @@ There is another block, **InOut-right**, that is exactly the same but the **pin*
 
 ![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-06.png)
 
-
-### Example 1: Using the InOut Block as input (ICE40 FPGA)
-
-This example is available on the **File/Examples/01-Input-Config/Alhmabra-II/01-button-LED** menu. It is an example of the **manually configuration** of a pin as input, for the **Alhambra-II ICE40 FPGA board**
-
-![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-02.png)
-
-The SW1 button is displayed on the **LED0**
-
-This is just an example on how to configure manually the pin as input using the InOut block. Usually this is done automatically by the Synthesizer
-
-#### Implementation
+### Implementation
 
 As the InOut blocks are foundamental, they all are implemented in **Verilog**. This verilog code is **generic**. The parameter `N` is used for chaging the number of data bits
 
@@ -108,6 +97,16 @@ assign din = oe ? {N{1'b0}}  : pin;
 //-- dout --> pin
 assign pin = oe ? dout : {N{1'bZ}};
 ```
+
+### Example 1: Using the InOut Block as input (ICE40 FPGA)
+
+This example is available on the **File/Examples/01-Input-Config/Alhmabra-II/01-button-LED** menu. It is an example of the **manually configuration** of a pin as input, for the **Alhambra-II ICE40 FPGA board**
+
+![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-02.png)
+
+The SW1 button is displayed on the **LED0**
+
+This is just an example on how to configure manually the pin as input using the InOut block. Usually this is done automatically by the Synthesizer
 
 You can **double click** on the block for displaying its implementation:
 
