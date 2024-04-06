@@ -8,8 +8,7 @@
   * [Quick Download](#quick-download)  
 * [Using the collection](#using-the-collection)  
   * [InOut: Configuring a pin as input or oputput](#inout-configuring-a-pin-as-input-or-output)  
-    * [ICE40](#ice40)
-      * [Example 1: Using the InOut block as Input (ICE40 FPGA)](#example-1-using-the-inout-block-as-input-ice40-fpga)  
+    * [Example 1: Using the InOut block as Input (ICE40 FPGA)](#example-1-using-the-inout-block-as-input-ice40-fpga)  
       * [Implementation](#implementation)  
       * [Example 2: Using the InOut block as Output (ICE40 FPGA)](#example-2-using-the-inout-block-as-output-ice40-fpga)  
       * [Example 3: Using the InOut as Input/Output](#example-3-using-the-inout-block-as-inputoutput-ice40-fpga)  
@@ -83,11 +82,7 @@ There is another block, **InOut-right**, that is exactly the same but the **pin*
 ![](https://github.com/FPGAwars/iceIO/raw/main/wiki/images/InOut-06.png)
 
 
-### ICE40
-
-Every FPGA family has its own InOut blocks. They all look the same (the same 4 ports)
-
-#### Example 1: Using the InOut Block as input (ICE40 FPGA)
+### Example 1: Using the InOut Block as input (ICE40 FPGA)
 
 This example is available on the **File/Examples/01-Input-Config/Alhmabra-II/01-button-LED** menu. It is an example of the **manually configuration** of a pin as input, for the **Alhambra-II ICE40 FPGA board**
 
