@@ -12,7 +12,7 @@
       * [Implementation](#implementation)  
     * [Example 2: Using the InOut block as Output (ICE40 FPGA)](#example-2-using-the-inout-block-as-output-ice40-fpga)  
     * [Example 3: Using the InOut as Input/Output](#example-3-using-the-inout-block-as-inputoutput-ice40-fpga)  
-    * [Example 4: Using the InOut block (ECP5 FPGA)](#example-2-using-the-inout-block-ecp5-fpga)  
+    * [Example 4: Using the InOut block (ECP5 FPGA)](#example-4-using-the-inout-block-as-input-ecp5-fpga)  
       * [Implementation](#implementation-1)  
       * [Example 5: Using the Inout block as output ECP5 FPGA](#example-5-using-the-inout-block-as-output-ecp5-fpga)  
       * [Example 6: Using the Inout block as input/ouput (ECP5 FPGA)](#example-6-using-the-inout-block-as-inputoutput-ecp5-fpga)  
