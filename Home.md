@@ -14,7 +14,7 @@
     * [Example 3: Using the InOut as Input/Output](#example-3-using-the-inout-block-as-inputoutput-ice40-fpga)  
     * [Example 4: Using the InOut block (ECP5 FPGA)](#example-4-using-the-inout-block-as-input-ecp5-fpga)  
     * [Example 5: Using the Inout block as output ECP5 FPGA](#example-5-using-the-inout-block-as-output-ecp5-fpga)  
-      * [Example 6: Using the Inout block as input/ouput (ECP5 FPGA)](#example-6-using-the-inout-block-as-inputoutput-ecp5-fpga)  
+    * [Example 6: Using the Inout block as input/ouput (ECP5 FPGA)](#example-6-using-the-inout-block-as-inputoutput-ecp5-fpga)  
   * [InOut: Multiple pins](#inout-multiple-pins)  
     * [Example 7: Configuration of two input pins (ICE40 FPGA)](#example-7-configuration-of-two-input-pins-ice40-fpga)  
     * [Implementation](#implementation-2)  
@@ -154,7 +154,7 @@ The **LED 0** is blinking
 
 This is just an example on how to configure manually the pin as **output** using the InOut-right block. Usually this is done automatically by the Synthesizer
 
-#### Example 6: Using the InOut Block as input/output (ECP5 FPGA)
+### Example 6: Using the InOut Block as input/output (ECP5 FPGA)
 
 This example is available on the **File/Examples/03-InOut-test/ULX3S-12F/01-Inout-button-LED** menu. It is an example of the **manually configuration** of a pin as input/output, for the **Radiona ULX3S ECP5 FPGA board**
 
